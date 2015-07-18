@@ -2,6 +2,7 @@
 * Distribution testing:
     1. Implement (or steal implementations of) some interesting distribution tests.
         * [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov–Smirnov_test)
+            * [Kuiper](https://en.wikipedia.org/wiki/Kuiper%27s_test)
         * [Anderson-Darling](https://en.wikipedia.org/wiki/Anderson–Darling_test): [Julia](https://github.com/manuamador/AD_StatTest-julia)
         * extended k-sample Anderson-Darling: [R kSamples](https://cran.r-project.org/web/packages/kSamples/index.html)
         * Two-dimensional kolmogorov-smirnov discussion via stack exchange 
