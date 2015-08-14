@@ -7,7 +7,9 @@
 
 
 * Molecular Dynamics Simulations
-https://dakota.sandia.gov
+  * The project page: https://dakota.sandia.gov
+  * The hope is that they have some great stuff to build on about providing guarantees (both mathematically and implementationally) for testing.
+  * I bet their area also has an analogue to fuzz testing.
 
 * Massive Graph Analytics
   * As for another possible use case, I've been trying to tie together our investigations and some of the big data graph algorithm stuff I've been thinking about.
