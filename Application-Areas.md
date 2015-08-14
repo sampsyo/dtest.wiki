@@ -11,11 +11,15 @@
 
 * Image Filters
 
+
+* Molecular Dynamics Simulations
+https://dakota.sandia.gov
+
 * Massive Graph Analytics
 As for another possible use case, I've been trying to tie together our investigations and some of the big data graph algorithm stuff I've been thinking about.
 Here's a 30 min video about a python/c++ package called networkit that we might find very useful as well
 https://networkit.iti.kit.edu
 Three things I thought were totally relevant are 
-..- powerlaw, a python module for testing for powerlaw distributions https://pypi.python.org/pypi/powerlaw
-..- networkit's wealth of random graph generation possibilities 
-..- the approximation algorithms they mention, for example for clustering coefficients (it would be cool if we could do input testing and then switch to run an approximation instead of an exact algorithm if we think it will be fine... or to do input testing to send a warning if an approximation might be bad!)
+  * powerlaw, a python module for testing for powerlaw distributions https://pypi.python.org/pypi/powerlaw
+  * networkit's wealth of random graph generation possibilities 
+  * the approximation algorithms they mention, for example for clustering coefficients (it would be cool if we could do input testing and then switch to run an approximation instead of an exact algorithm if we think it will be fine... or to do input testing to send a warning if an approximation might be bad!)
