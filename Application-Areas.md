@@ -19,6 +19,7 @@ https://dakota.sandia.gov
 As for another possible use case, I've been trying to tie together our investigations and some of the big data graph algorithm stuff I've been thinking about.
 Here's a 30 min video about a python/c++ package called networkit that we might find very useful as well
 https://networkit.iti.kit.edu
+
 Three things I thought were totally relevant are 
   * powerlaw, a python module for testing for powerlaw distributions https://pypi.python.org/pypi/powerlaw
   * networkit's wealth of random graph generation possibilities 
