@@ -10,14 +10,16 @@
 https://dakota.sandia.gov
 
 * Massive Graph Analytics
-As for another possible use case, I've been trying to tie together our investigations and some of the big data graph algorithm stuff I've been thinking about.
-Here's a 30 min video about a python/c++ package called networkit that we might find very useful as well
-https://networkit.iti.kit.edu .  Three things I thought were totally relevant are
-  * powerlaw, a python module for testing for powerlaw distributions https://pypi.python.org/pypi/powerlaw
-  * networkit's wealth of random graph generation possibilities 
-  * the approximation algorithms they mention, for example for clustering coefficients (it would be cool if we could do input testing and then switch to run an approximation instead of an exact algorithm if we think it will be fine... or to do input testing to send a warning if an approximation might be bad!)
+  * As for another possible use case, I've been trying to tie together our investigations and some of the big data graph algorithm stuff I've been thinking about.
+  * Here's a 30 min video about a python/c++ package called networkit that we might find very useful as well
+https://networkit.iti.kit.edu .  
+  * Three things I thought were totally relevant are
+    * powerlaw, a python module for testing for powerlaw distributions https://pypi.python.org/pypi/powerlaw
+    * networkit's wealth of random graph generation possibilities 
+    * the approximation algorithms they mention, for example for clustering coefficients (it would be cool if we could do input testing and then switch to run an approximation instead of an exact algorithm if we think it will be fine... or to do input testing to send a warning if an approximation might be bad!)
 
-* Parallel Triangle Counting in Large Real World Graphs (sort of a subarea of the above)
+* Parallel Triangle Counting in Large Real World Graphs 
+  - This is sort of a subarea of the above... but maybe interesting in its own right.
   - There is a growing body of literature on why triangle algorithms work well on real world graphs.
   - This paper uses a model for generating random "real world graphs" (http://arxiv.org/pdf/1407.1116v1.pdf)
   - One salient point is that the degree distribution of the graph heavily influences the total runtime.
