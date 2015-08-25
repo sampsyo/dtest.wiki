@@ -28,7 +28,7 @@
   - Hash tables and other load balancing seem like something we need to tackle first though.
  
 * Financial/Portfolio stress testing:
-  * If you have a financial portfolio, with many financial things, each with can make money or lose money, then you might want to assess which things are doing well on the current input distributions and which things are risky.
+  * If you have a financial portfolio, with many financial things, each can make money or lose money, and so you want to assess which things are doing well on the current input distributions and which things are risky.
   * This seems to be a classic area in stats thats being revived a bit by data scientists.
   * Here's a somewhat disappointing video with some high level observations: https://www.youtube.com/watch?v=_0HPHhkFwg0
   * I like her points about differentiating the "designer" and "evaluator", where the designer has intentions for each thing, and the evaluator wants to somewhat externally tell you which will do well and which may fail. 
