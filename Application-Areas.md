@@ -27,3 +27,11 @@
   - Since I've been working on parallel algorithm things, I would love to extend our framework. 
   - Hash tables and other load balancing seem like something we need to tackle first though.
  
+* Financial/Portfolio stress testing:
+  * If you have a financial portfolio, with many financial things, each with can make money or lose money, then you might want to assess which things are doing well on the current input distributions and which things are risky.
+  * This seems to be a classic area in stats thats being revived a bit by data scientists.
+  * Here's a somewhat disappointing video with some high level observations: https://www.youtube.com/watch?v=_0HPHhkFwg0
+  * I like her points about differentiating the "designer" and "evaluator", where the designer has intentions for each thing, and the evaluator wants to somewhat externally tell you which will do well and which may fail. 
+  * Also, she hints at techniques where instead of looking at all the 2^n tests for n things, you impose some independence assumptions, and test things somewhat separately.
+  * She references this paper by Lattimore and Hutter and it looks a little too optimistic but it does have lots of references:  http://arxiv.org/pdf/1111.3846v1.pdf
+  * Anyway, I guess the hope is that we can use the dtest framework for shed some light on this almost social science domain.  I think that would be super cool.  And get us on reddit or something.  #hoopdreamsfornerds
