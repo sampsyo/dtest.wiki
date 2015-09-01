@@ -4,18 +4,18 @@
   * Running approximations for image processing does seem like it will be a solid "test if the approximation will work" scenario. 
 
 ### Distribution testing:
-    1. Implement (or steal implementations of) some interesting distribution tests.
-        * [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov–Smirnov_test)
-            * [Kuiper](https://en.wikipedia.org/wiki/Kuiper%27s_test)
-        * [Anderson-Darling](https://en.wikipedia.org/wiki/Anderson–Darling_test): [Julia](https://github.com/manuamador/AD_StatTest-julia)
-        * extended k-sample Anderson-Darling: [R kSamples](https://cran.r-project.org/web/packages/kSamples/index.html)
-        * Two-dimensional kolmogorov-smirnov discussion via stack exchange 
+1. Implement (or steal implementations of) some interesting distribution tests.
+  * [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov–Smirnov_test)
+    * [Kuiper](https://en.wikipedia.org/wiki/Kuiper%27s_test)
+  * [Anderson-Darling](https://en.wikipedia.org/wiki/Anderson–Darling_test): [Julia](https://github.com/manuamador/AD_StatTest-julia)
+  * extended k-sample Anderson-Darling: [R kSamples](https://cran.r-project.org/web/packages/kSamples/index.html)
+     * Two-dimensional kolmogorov-smirnov discussion via stack exchange 
           (http://stats.stackexchange.com/questions/25946/goodness-of-fit-for-2d-histograms)
-    2. Theory paper links
-       * Clement Canonne's Distribution Testing Survey
+2. Theory paper links
+  * Clement Canonne's Distribution Testing Survey
          (http://eccc.hpi-web.de/report/2015/063/)
-       * Recent blog post with some more results: https://mittheory.wordpress.com/2015/08/09/distribution-testing-do-it-with-class/
-    3. Generate some samples form known-similar distributions and run these test on them; similarly for known-different distributions. Check that they actually give the right answers.
+  * Recent blog post with some more results: https://mittheory.wordpress.com/2015/08/09/distribution-testing-do-it-with-class/
+3. Generate some samples form known-similar distributions and run these test on them; similarly for known-different distributions. Check that they actually give the right answers.
 
 ### Collect some hash functions whose uniformity we can compare.
   * We made some progress on this last time.
