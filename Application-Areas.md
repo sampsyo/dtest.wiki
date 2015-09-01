@@ -1,16 +1,16 @@
  
-## Hash Tables
+### Hash Tables
   - This blog post (and other posts on the blog) do some testing of real world hash functions and how well they work for different application areas (http://research.neustar.biz/2012/08/20/k-minimum-values-sketching-error-hash-functions-and-you/).
   - I haven't read it thoroughly, but it seems like it could have some good things for us to recreate.
 
-## Image Filters
+### Image Filters
 
-## Molecular Dynamics Simulations
+### Molecular Dynamics Simulations
   * The project page: https://dakota.sandia.gov
   * The hope is that they have some great stuff to build on about providing guarantees (both mathematically and implementationally) for testing.
   * I bet their area also has an analogue to fuzz testing.
 
-## Massive Graph Analytics
+### Massive Graph Analytics
   * As for another possible use case, I've been trying to tie together our investigations and some of the big data graph algorithm stuff I've been thinking about.
   * Nice package: https://networkit.iti.kit.edu .  
   * They have a concise, informative overview video, and it contains three things I thought were totally relevant:
@@ -18,7 +18,7 @@
     * networkit's wealth of random graph generation possibilities 
     * the approximation algorithms they mention, for example for clustering coefficients (it would be cool if we could do input testing and then switch to run an approximation instead of an exact algorithm if we think it will be fine... or to do input testing to send a warning if an approximation might be bad!)
 
-## Parallel Triangle Counting in Large Real World Graphs 
+### Parallel Triangle Counting in Large Real World Graphs 
   - This is sort of a subarea of the above... but maybe interesting in its own right.
   - There is a growing body of literature on why triangle algorithms work well on real world graphs.
   - This paper uses a model for generating random "real world graphs" (http://arxiv.org/pdf/1407.1116v1.pdf)
@@ -26,7 +26,7 @@
   - Since I've been working on parallel algorithm things, I would love to extend our framework. 
   - Hash tables and other load balancing seem like something we need to tackle first though.
  
-## Financial/Portfolio stress testing:
+### Financial/Portfolio stress testing:
   * If you have a financial portfolio, with many financial things, each can make money or lose money, and so you want to assess which things are doing well on the current input distributions and which things are risky.
   * This seems to be a classic area in stats thats being revived a bit by data scientists.
   * Here's a somewhat disappointing video with some high level observations: https://www.youtube.com/watch?v=_0HPHhkFwg0
@@ -35,7 +35,7 @@
   * She references this paper by Lattimore and Hutter and it looks a little too optimistic but it does have lots of references:  http://arxiv.org/pdf/1111.3846v1.pdf
   * Anyway, I guess the hope is that we can use the dtest framework for shed some light on this almost social science domain.  I think that would be super cool.  And get us on reddit or something.  #hoopdreamsfornerds
 
-## Worthiness of expensive computations.
+### Worthiness of expensive computations.
   * Luis had an idea for a project that could be a killer application for us.  
   * Can we test whether it's a good idea to rerun the same set of computations on an updated data set?  
   * I'm imagining a scenario where a company or research group runs an energy and time intensive computation, and after doing so, some time passes, and their data has changed slightly.  Is it worth it to rerun the computation or will doing so likely lead to the same results. 
