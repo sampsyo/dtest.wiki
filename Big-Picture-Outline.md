@@ -1,0 +1,11 @@
+# Project / Paper Optimistic Outcomes
+
+1. We develop a suite of algorithms to test properties of the input distribution to a user-written application.  Our tests occur at run time, come with with formal guarantees, and incur minimal overhead.  We can also test output distributions for functions that generate multiple outputs. Combined input/output distribution testing generalizes black-box program verification.  To maximize efficiency and practicality, we employ approximation algorithms recently developed in the theoretical computer science community for discrete distribution testing.
+
+2. We accompany our suite of distribution testing algorithms with a formal analysis for many common use cases. For example, we introduce a formal model for fuzz testing and derive asymptotic guarantees.  One use case is the following. A user will test their application on collection of possible input distributions.  Afterward, we can give run-time derived guarantees and information about how well the current input distribution resembles the test distributions.  Moreover, we derive our guarantees from explicit error bounds for some common situations.
+
+3. As an application of formal fuzz testing, we consider the task of choosing a good hash function.  We empirically verify that our run-time distribution testing framework leads to better load balancing and only incurs a small overhead in time.
+
+4.  As another application, we look at approximation algorithms (for images, or graphs, or noisy diffs, or machine learning, or finance).  In this scenario, the algorithm already trades accuracy for efficiency.  For algorithms where the accuracy depends on the input distributions, we provide a dynamic, run-time ensemble approach to producing more accurate solutions by choosing the appropriate algorithms.  When only a single algorithm exists for a task, we provide a confidence score. 
+
+5.  As a final application, we consider the question of automatically determining the value in rerunning an expensive computation on slightly modified data. This task fits well into the distribution testing framework.  More precisely, our algorithms provide confidence guarantees that accurately predict how different the output will be on the new data compared with the old. 
