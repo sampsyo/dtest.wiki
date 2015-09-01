@@ -36,7 +36,7 @@
   * Anyway, I guess the hope is that we can use the dtest framework for shed some light on this almost social science domain.  I think that would be super cool.  And get us on reddit or something.  #hoopdreamsfornerds
 
 ## Worthiness of expensive computations.
-  * Luis had an for a project that could be a killer application for us.  
+  * Luis had an idea for a project that could be a killer application for us.  
   * Can we test whether it's a good idea to rerun the same set of computations on an updated data set?  
   * I'm imagining a scenario where a company or research group runs an energy and time intensive computation, and after doing so, some time passes, and their data has changed slightly.  Is it worth it to rerun the computation or will doing so likely lead to the same results. 
   * Distribution testing seems to fit well with this task in a couple of ways:
