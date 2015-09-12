@@ -1,5 +1,15 @@
 * Currently, we have several hash functions, borrowed from that guy.  We can sample ints from a distribution D and calculate several measures, detailed in the next bullet point.
 
+* At solstice on 8/16/15 we implemented
+  * Sample x, y randomly from distribution Normal
+  * Only keep samples between [0,1]
+  * Check if hash(x) == hash(y)
+  * Leads to Pr[hash(x) = hash(y)] estimate
+  * We output Pr[hash(x) = hash(y)] * (# Buckets)
+  * Should be = 1 for perfect hash function
+  * Less than one is sampling error
+  * Worst case is (# Buckets)
+
 * For correctness, several measures may be useful.  
   * We can empirically estimate Pr[collision] by performing the following test many times:
     * Sample x, y randomly from distribution D
