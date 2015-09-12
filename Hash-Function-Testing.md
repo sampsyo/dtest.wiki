@@ -1,6 +1,14 @@
+### Milstead on 9/12/15
+* Create Generator class to be a wrapper around the C++ distributions.
+* Added a piecewise_constant distribution that favors smaller numbers.
+* Wrote a python script to sort the outputs and print them as we sample more.
+* Currently unclear about how to differentiate hash functions.
+
+### Solstice on 8/16/15 
+
 * Currently, we have several hash functions, borrowed from that guy.  We can sample ints from a distribution D and calculate several measures, detailed in the next bullet point.
 
-* At solstice on 8/16/15 we implemented
+* We implemented
   * Sample x, y randomly from distribution Normal
   * Only keep samples between [0,1]
   * Check if hash(x) == hash(y)
