@@ -1,3 +1,11 @@
+### Fremont Day
+* Add more distributions
+* Investigate uniform/poisson weirdness
+* Score then choose the best (finding tests for the same dists)
+
+* Step 1: test function, rank each hash, write to file the tests and params
+* Step 2: runtime checker classifies the new dist against output file, chooses a hash function, produces a runtime warning if no best match.
+
 ### OpenCV  
   * Previous Goal: Install OpenCV and get a few of the edge-detection filters running on example images. Run some images through them and compare the outputs.
   * This got postponed a bit while we look at Hash functions and potentially other applications with a more clear vision.  
