@@ -1,8 +1,9 @@
-### Milstead on 9/12/15
+### Milstead / Fremont on 9/12/15
 * Create Generator class to be a wrapper around the C++ distributions.
-* Added a piecewise_constant distribution that favors smaller numbers.
-* Wrote a python script to sort the outputs and print them as we sample more.
-* Currently unclear about how to differentiate hash functions.
+* Added a piecewise_constant distribution that favors smaller numbers (in hash.cpp).  Also added poisson and uniform.
+* Wrote a python script (runner.py) to sort the hash function rankings and print them as we sample more.
+* Currently unclear about how to differentiate hash functions, but we have some solid leads about small range data vs large range.  We get consistent rankings of hash functions, detailed in output.txt
+* Added water in the well to first steps file: we can have an automated test, summarize, check sequence.
 
 ### Solstice on 8/16/15 
 
