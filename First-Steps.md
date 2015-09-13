@@ -2,7 +2,7 @@
 * Add more distributions
 * Investigate uniform/poisson weirdness
 * Score then choose the best (finding tests for the same dists)
----
+
 * Water in the well
   * Step 1: test function, rank each hash, write to file the tests and params
   * Step 2: runtime checker classifies the new dist against output file, chooses a hash function, produces a runtime warning if no best match.
