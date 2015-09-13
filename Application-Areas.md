@@ -43,3 +43,4 @@
     * If we could quickly score the new data, then we could help inform the decision whether to rerun the computation. 
     * If the output was itself a distribution, then maybe we could say something about the output distribution for the old data vs the new data.  
    * Overall, it's like a "noisy diff" but with more focus on fine-grained properties of the distribution. 
+* One easy direction:  consider a distributed setting and do local checks if we should redo the global hash function. 
