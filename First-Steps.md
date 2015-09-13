@@ -1,17 +1,20 @@
-### Fremont Day
+## Fremont Day TODO List
 * Add more distributions
 * Investigate uniform/poisson weirdness
 * Score then choose the best (finding tests for the same dists)
+---
+* Water in the well
+  * Step 1: test function, rank each hash, write to file the tests and params
+  * Step 2: runtime checker classifies the new dist against output file, chooses a hash function, produces a runtime warning if no best match.
+  * We already have, in the check dir, some semblance of the ks2test.
 
-* Step 1: test function, rank each hash, write to file the tests and params
-* Step 2: runtime checker classifies the new dist against output file, chooses a hash function, produces a runtime warning if no best match.
-
-### OpenCV  
+### Previous Days 
+* OpenCV  
   * Previous Goal: Install OpenCV and get a few of the edge-detection filters running on example images. Run some images through them and compare the outputs.
   * This got postponed a bit while we look at Hash functions and potentially other applications with a more clear vision.  
   * Running approximations for image processing does seem like it will be a solid "test if the approximation will work" scenario. 
 
-### Distribution testing:
+* Distribution testing:
 1. Implement (or steal implementations of) some interesting distribution tests.
   * [Kolmogorov-Smirnov](https://en.wikipedia.org/wiki/Kolmogorov–Smirnov_test)
     * [Kuiper](https://en.wikipedia.org/wiki/Kuiper%27s_test)
@@ -25,6 +28,6 @@
   * Recent blog post with some more results: https://mittheory.wordpress.com/2015/08/09/distribution-testing-do-it-with-class/
 3. Generate some samples form known-similar distributions and run these test on them; similarly for known-different distributions. Check that they actually give the right answers.
 
-### Collect some hash functions whose uniformity we can compare.
+* Collect some hash functions whose uniformity we can compare.
   * We made some progress on this last time.
   * We should start working on thinking through some formal testing criteria. 
