@@ -9,3 +9,6 @@
 4.  As another application, we look at approximation algorithms (for images, or graphs, or noisy diffs, or machine learning, or finance).  In this scenario, the algorithm already trades accuracy for efficiency.  For algorithms where the accuracy depends on the input distributions, we provide a dynamic, run-time ensemble approach to producing more accurate solutions by choosing the appropriate algorithms.  When only a single algorithm exists for a task, we provide a confidence score. 
 
 5.  As a final application, we consider the question of automatically determining the value in rerunning an expensive computation on slightly modified data. This task fits well into the distribution testing framework.  More precisely, our algorithms provide confidence guarantees that accurately predict how different the output will be on the new data compared with the old. 
+
+### Data Predictability
+Another way to phrase why dtest will work is that there are many data sets / types / patterns with lots of predictability.  Some data are not predictable at all.  But certain data, although they change frequently, may have very similar properties.  For example, data coming from sensors or social media or simulations might be updated regularly, but have consistency.  This is different from (i) static data, and (ii) changing data with no predictability. 
