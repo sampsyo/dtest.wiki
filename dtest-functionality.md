@@ -25,9 +25,11 @@
   * automatically choose the best algorithm (or parameters) 
 
 ### Large number of samples paradox! 
-Stackexchange posts about testing normality when you have a large number of samples.  The discussion is comparing two ideas of close to normal.  The first is a small amount of noise in a real life data set, that is normal for some practical purposes.  The second is generating samples from an actual normal and how you when you get more samples, it should look more normal (as opposed to more possibly noisy).  This will be something we need to formalize and fix.  I think the notion of looking at distances between distributions, such as the total variation distance, and letting this vary appropriately based on sample size, is a great way to go (this is what the theory people do).
+Stackexchange post about testing normality when you have a large number of samples.  The discussion is comparing two ideas of close to normal.  The first is a small amount of noise in a real life data set, that is normal for some practical purposes.  The second is generating samples from an actual normal and how you when you get more samples, it should look more normal (as opposed to more possibly noisy).  This will be something we need to formalize and fix.  I think the notion of looking at distances between distributions, such as the total variation distance, and letting this vary appropriately based on sample size, is a great way to go (this is what the theory people do).
 http://stats.stackexchange.com/questions/2492/is-normality-testing-essentially-useless
-and this one
+Many of the comments have interesting content and references. 
+
+Some other links: 
 http://stackoverflow.com/questions/23251759/how-to-determine-what-is-the-probability-distribution-function-from-a-numpy-arra
 Also an interesting article they mention about comparing some social science studies 
 http://isites.harvard.edu/fs/docs/icb.topic988008.files/micceri89.pdf
