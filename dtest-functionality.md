@@ -29,3 +29,6 @@ Stackexchange posts about testing normality when you have a large number of samp
 http://stats.stackexchange.com/questions/2492/is-normality-testing-essentially-useless
 and this one
 http://stackoverflow.com/questions/23251759/how-to-determine-what-is-the-probability-distribution-function-from-a-numpy-arra
+Also an interesting article they mention about comparing some social science studies 
+http://isites.harvard.edu/fs/docs/icb.topic988008.files/micceri89.pdf
+
