@@ -24,4 +24,7 @@
   * find out which algorithms work best for which distributions
   * automatically choose the best algorithm (or parameters) 
 
+### Testing our algorithms.
+I've been looking into some of the theory literature and there are many cool results for testing different type of distributions.  However some of the algorithms are quite hairy and I imagine we will want to make some practical simplifications.  To justify doing so, we might need to do some testing of our own, to see which simplifications seem to retain vs negate the theory results.  We need to thing about some tests to test dtest!
+
 
