@@ -1,3 +1,8 @@
+### Relevant links to explore 
+- New paper: http://arxiv.org/pdf/1411.7191v2.pdf This inspires the following direction for us.  In theory, you need certain independence assumptions (pairwise, four-wise, completely independent, etc) to get precise concentration bounds.  Certain hash functions (like OurHash) are pairwise independent, but apparently fail for applications that need more independence.  Other hash functions apparently behave in practice like they have more independence than they really do.  A potential application we could test, explicitly or implicitly, is the amount of independence exhibited by the hash function, on the current input distribution, and we can flag a warning if it is not independent enough, or automatically switch to a more heavy duty hash function. 
+
+- Survey about all sorts of hashing things: http://arxiv.org/abs/1504.06804
+
 ### Milstead / Fremont on 9/12/15
 * Create Generator class to be a wrapper around the C++ distributions.
 * Added a piecewise_constant distribution that favors smaller numbers (in hash.cpp).  Also added poisson and uniform.
