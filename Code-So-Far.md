@@ -7,3 +7,14 @@ As of 12/7/2015:
 - Finally, an evaluation script called `eval.py` checks which hash function is *actually* best for a given data set. Its arguments are the configuration file (`alternatives.json`) and a data file.
 
 The idea is that you should compare the ground-truth result from `eval.py` with the recommendation produced by a combination of `drive.py` and `findclosest.py`.
+
+---
+
+Next steps:
+
+- A better hash function scoring metric. The current pairwise collision method is broken for real-world data files. Investigate SMHasher.
+- Add another level of automation that runs the entire toolchain and evaluates its performance.
+- Implement better distribution testers.
+- Abstract the interface so this works for more than just hash functions.
+- Add robustness/sensitivity testing.
+- Then, the paper skeleton!
