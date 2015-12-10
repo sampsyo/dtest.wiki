@@ -13,9 +13,12 @@ The idea is that you should compare the ground-truth result from `eval.py` with 
 Next steps:
 
 - (DONE! 12/9/15) A better hash function scoring metric. The current pairwise collision method is broken for real-world data files. 
-- Investigate SMHasher.
 - (DONE! 12/9/15) Add another level of automation that runs the entire toolchain and evaluates its performance.
+- Output more data from closest vs winner comparison.
 - Implement better distribution testers.
+- Another data set / application.
+- Investigate SMHasher and other related hash function testing.
 - Abstract the interface so this works for more than just hash functions.
 - Add robustness/sensitivity testing.
-- Then, the paper skeleton!
+- Muse about an infinite alternative set (parameterized)
+- Paper skeleton!
