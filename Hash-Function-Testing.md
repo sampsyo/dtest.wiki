@@ -1,6 +1,10 @@
 ### Hash testing state of the art
 http://programmers.stackexchange.com/questions/49550/which-hashing-algorithm-is-best-for-uniqueness-and-speed
 
+2014 Summer School:
+http://www.diku.dk/summer-school-2014/
+(we should at least be familiar with all of the material...)
+
 ### Relevant links to explore 
 - New paper: http://arxiv.org/pdf/1411.7191v2.pdf This inspires the following direction for us.  In theory, you need certain independence assumptions (pairwise, four-wise, completely independent, etc) to get precise concentration bounds.  Certain hash functions (like OurHash) are pairwise independent, but apparently fail for applications that need more independence.  Other hash functions apparently behave in practice like they have more independence than they really do.  A potential application we could test, explicitly or implicitly, is the amount of independence exhibited by the hash function, on the current input distribution, and we can flag a warning if it is not independent enough, or automatically switch to a more heavy duty hash function. 
 
