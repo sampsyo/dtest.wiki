@@ -12,8 +12,9 @@ The idea is that you should compare the ground-truth result from `eval.py` with 
 
 Next steps:
 
-- A better hash function scoring metric. The current pairwise collision method is broken for real-world data files. Investigate SMHasher.
-- Add another level of automation that runs the entire toolchain and evaluates its performance.
+- (DONE! 12/9/15) A better hash function scoring metric. The current pairwise collision method is broken for real-world data files. 
+- Investigate SMHasher.
+- (DONE! 12/9/15) Add another level of automation that runs the entire toolchain and evaluates its performance.
 - Implement better distribution testers.
 - Abstract the interface so this works for more than just hash functions.
 - Add robustness/sensitivity testing.
