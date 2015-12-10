@@ -2,7 +2,7 @@
 ### Hash Tables
   - new and possibly useful theory paper http://arxiv.org/abs/1411.7191 on better hash function stuff and approximation algorithms and this one http://arxiv.org/abs/1411.4982
   - This blog post (and other posts on the blog) do some testing of real world hash functions and how well they work for different application areas (http://research.neustar.biz/2012/08/20/k-minimum-values-sketching-error-hash-functions-and-you/).
-  - I haven't read it thoroughly, but it seems like it could have some good things for us to recreate.
+  - What about LSH?  Does this give a different quality metric?
 
 ### Image Filters
 
