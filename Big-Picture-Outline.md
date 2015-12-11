@@ -4,6 +4,7 @@
 **Punchline:** Distribution testing can be a low effort way to choose the best algorithm.
 
 Contributions
+
 1. Workflow to make distribution testing practical.
 1. Distribution testing solves the problem of X in domain Y.
 1. Distribution testing conceptually simplifies and helps define the problem space of unpredictable data and unspecific quality.
