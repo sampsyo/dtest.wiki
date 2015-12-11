@@ -1,5 +1,24 @@
 # Project / Paper Optimistic Outcomes
 
+## Winter Abstract / Outline
+**Punchline:** Distribution testing can be a low effort way to choose the best algorithm.
+
+Contributions
+1) Workflow to make distribution testing practical.
+2) Distribution testing solves the problem of X in domain Y.
+3) Distribution testing conceptually simplifies and helps define the problem space of unpredictable data and unspecific quality.
+
+Problem
+- Enforcing statistical quality properties
+- Formalizing fuzz testing
+- Choosing the best algorithm or parameter set
+- Applications with more deterministic quality.  These have good type checking and correctness testing.  Other application with aggregate/statistical quality.  The latter is getting more important and is underserved.   
+- Identifying a category of problems, solved in different ways in different domains (OS scheduling, load balancing, repeated small computationally).  In scientific computing, there might be an actual distribution and different algorithms actually depend on this.  Identify the common thread.  
+- We found four domain case studies.  We can outperform them on the key metric over the best static parameter setting.  We can measure either over time on a long data set or over many different data sets.  
+- If we do actually solve problem of running the right algorithm when we have unpredictable input, we can put this right up front.  For example, for LSH we can do better than any single algorithm, when run on many data sets. 
+
+
+## Summer Abstract
 1. We develop a suite of algorithms to test properties of the input distribution to a user-written application.  Our tests occur at run time, come with with formal guarantees, and incur minimal overhead.  We can also test output distributions for functions that generate multiple outputs. Combined input/output distribution testing generalizes black-box program verification.  To maximize efficiency and practicality, we employ approximation algorithms recently developed in the theoretical computer science community for discrete distribution testing.
 
 2. We accompany our suite of distribution testing algorithms with a formal analysis for many common use cases. For example, we introduce a formal model for fuzz testing and derive asymptotic guarantees.  One use case is the following. A user will test their application on collection of possible input distributions.  Afterward, we can give run-time derived guarantees and information about how well the current input distribution resembles the test distributions.  Moreover, we derive our guarantees from explicit error bounds for some common situations.
