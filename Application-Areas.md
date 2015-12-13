@@ -4,6 +4,12 @@
   - This blog post (and other posts on the blog) do some testing of real world hash functions and how well they work for different application areas (http://research.neustar.biz/2012/08/20/k-minimum-values-sketching-error-hash-functions-and-you/).
   - What about LSH?  Does this give a different quality metric?
 
+### Sketching 
+* Count min sketch uses lots of hash functions
+http://web.stanford.edu/class/cs168/l/l2.pdf
+* Deterministic heavy hitter algorithm that does much better when the input data is zipfian
+https://icmi.cs.ucsb.edu/research/tech_reports/reports/2005-23.pdf
+
 ### Image Filters
 
 ### Molecular Dynamics Simulations
