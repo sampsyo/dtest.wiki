@@ -1,3 +1,11 @@
+## February 20 
+
+- gather locality-sensitive hashing algorithms
+- continue writing in sections
+- look into smasher
+- formulate exactly what experiment we want for the similarity application
+- gather more distribution tests from the literature
+
 ## Fremont Day TODO List
 * Add more distributions
 * Investigate uniform/poisson weirdness
