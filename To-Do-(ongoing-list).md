@@ -1,26 +1,26 @@
 ## February 20 
 
-### gather locality-sensitive hashing algorithms
-- FALCONN https://pypi.python.org/pypi/FALCONN
-- Covering LSH http://arxiv.org/abs/1507.03225 / http://arxiv.org/pdf/1602.02620.pdf
-- FLANN http://www.cs.ubc.ca/research/flann/
-- E2LSH http://www.mit.edu/~andoni/LSH/manual.pdf
-- OptimalLSH https://github.com/yahoo/Optimal-LSH
+- gather locality-sensitive hashing algorithms
+  - FALCONN https://pypi.python.org/pypi/FALCONN
+  - Covering LSH http://arxiv.org/abs/1507.03225 / http://arxiv.org/pdf/1602.02620.pdf
+  - FLANN http://www.cs.ubc.ca/research/flann/
+  - E2LSH http://www.mit.edu/~andoni/LSH/manual.pdf
+  - OptimalLSH https://github.com/yahoo/Optimal-LSH
 
-### continue writing in sections
-- details for approximation and accuracy (apps 3 and 4)
+- continue writing in sections
+  - details for approximation and accuracy (apps 3 and 4)
 
-### look into smasher
-- https://github.com/aappleby/smhasher
+- look into smasher
+  - https://github.com/aappleby/smhasher
 
-### formulate exactly what experiment we want for the similarity application
--  need to (1) motivate our quality measure, and (2) distinguish among hash alternatives
+- formulate exactly what experiment we want for the similarity application
+  -  need to (1) motivate our quality measure, and (2) distinguish among hash alternatives
 
-### gather more distribution tests from the literature
-- http://www.wisdom.weizmann.ac.il/~oded/PDF/pt-dist.pdf
-- http://arxiv.org/abs/1601.05557
-- http://www.cs.columbia.edu/~ccanonne/files/papers/2015-testingkhistograms.pdf
-- http://www.cs.columbia.edu/~ccanonne/files/misc/2015-survey-distributions.pdf
+- gather more distribution tests from the literature
+  - http://www.wisdom.weizmann.ac.il/~oded/PDF/pt-dist.pdf
+  - http://arxiv.org/abs/1601.05557
+  - http://www.cs.columbia.edu/~ccanonne/files/papers/2015-testingkhistograms.pdf
+  - http://www.cs.columbia.edu/~ccanonne/files/misc/2015-survey-distributions.pdf
 
 
 ## Fremont Day TODO List
