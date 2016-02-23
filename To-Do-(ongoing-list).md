@@ -2,10 +2,10 @@
 
 ### gather locality-sensitive hashing algorithms
 - FALCONN https://pypi.python.org/pypi/FALCONN
-- http://arxiv.org/abs/1507.03225 / http://arxiv.org/pdf/1602.02620.pdf
-- http://www.cs.ubc.ca/research/flann/
-- http://www.mit.edu/~andoni/LSH/manual.pdf
-- https://github.com/yahoo/Optimal-LSH
+- Covering LSH http://arxiv.org/abs/1507.03225 / http://arxiv.org/pdf/1602.02620.pdf
+- FLANN http://www.cs.ubc.ca/research/flann/
+- E2LSH http://www.mit.edu/~andoni/LSH/manual.pdf
+- OptimalLSH https://github.com/yahoo/Optimal-LSH
 
 ### continue writing in sections
 - details for approximation and accuracy (apps 3 and 4)
