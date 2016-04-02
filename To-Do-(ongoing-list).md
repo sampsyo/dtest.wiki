@@ -11,6 +11,9 @@
 4. Generate useful plots for the three applications we have so far that are worth including in the paper.
   1. Figure out how to generate a plot that compares a given dtest-ified application with "the best static configuration."
 5. Add useful logging to the `dtest` program.
+6. Add the Robert Grosse ML Model selections stuff.
+  1. Add it as a submodule, if that's the right thing to do https://github.com/rgrosse/compositional_structure_search
+  2. Explore its viability as a case study / app.
 
 ## February 20 
 
