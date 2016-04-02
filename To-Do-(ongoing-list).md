@@ -1,3 +1,12 @@
+## April 1
+
+1. Finish pushing the initial version of LSH through the dtest framework.
+  1. Support extensible distribution tests (just like we now have extensible distribution *generators*).
+  2. Write appropriate distribution tests for the LSH application.
+  3. Run it (`python -m dtest lsh-examples`) and see how it goes.
+  4. Add more distribution choices to the application.
+2. Finish the chunking and shuffling business for the distance application.
+
 ## February 20 
 
 1 gather locality-sensitive hashing algorithms
