@@ -1,6 +1,6 @@
 ## April 1
 
-1. [ ] Finish pushing the initial version of LSH through the dtest framework.
+1. Finish pushing the initial version of LSH through the dtest framework.
   1. Support extensible distribution tests (just like we now have extensible distribution *generators*).
   2. Write appropriate distribution tests for the LSH application.
   3. Run it (`python -m dtest lsh-examples`) and see how it goes.
