@@ -5,7 +5,10 @@
   2. Write appropriate distribution tests for the LSH application.
   3. Run it (`python -m dtest lsh-examples`) and see how it goes.
   4. Add more distribution choices to the application.
+  5. Think more about the right "score" function for the approx-KNN/LSH application.
 2. Finish the chunking and shuffling business for the distance application.
+3. Paper: add specific description of each application's quality metric. Add a section that describes, generically, how applications should specify this.
+4. Generate useful plots for the three applications we have so far that are worth including in the paper.
 
 ## February 20 
 
