@@ -1,3 +1,32 @@
+## May 29 
+
+1. Pre-paper planning and tasks.  Goal: LSH case study and background and vision.
+  1. Explain that real application have a variety of interesting, statistical scoring possibilities
+  2. LSH Case study
+    - synthetic data sets
+    - justify score function (num_probes + bucket size?)
+    - p-value for multivariate data
+    - difference in best parameters for the real world datasets
+    - performance score, too
+  3. Briefly describe future case studies (ML, Image Filters, Parallel Similarity Search, ...)
+  4. Related work 
+      - Nitro and follow-up, 
+      - Hadi's paper, 
+      - fuzz testing)
+  5. Distribution testing theory literature
+    - equivalence testing.
+    - ks_2samp test
+    - uniformity testing
+  6. dTest Framework details
+    - wrapper around a program
+    - statistical tests at runtime, for the input, and for guarantees
+    - extensible test and distribution generation
+    - configuration file
+    - how to run dTest
+    - how to interpret the output / results 
+
+2. The previous todo list is still relevant for bigger tasks.
+
 ## April 1
 
 1. Finish pushing the initial version of LSH through the dtest framework.
