@@ -25,6 +25,30 @@
     - how to run dTest
     - how to interpret the output / results 
 
+2. Writing! Task list.
+  1. Brain dumping for LSH stuff.  Leave blanks for future science.
+  1. Describe the dTest system, as it works currently.
+    - overview
+    - examples (command line)
+    - intermediate files
+    - writing an extensible distribution or test
+    - future features
+  2. Picture drafts
+    - Fix that damn picture (about the overall system), with section numbers.
+  2. Describe the ks_2samp and Clopson-Pearsonson, briefly.
+  3. Gather some references and add short blurbs about them.
+    - Nitro
+    - Petabricks
+    - Hadi's paper
+    - Hash testing paper
+    - Review some current parameter choosing strategies for LSH
+  3. Make a pass over the intro
+  3. Propose evaluation methodology, hypothetically
+    - generate a fake plot or two
+  4. Collapse the applications into a single, coherent section.
+    - brain dump some more details about them
+    - transcribe our email conversation about the ML application 
+
 2. The previous todo list is still relevant for bigger tasks.
 
 ## April 1
