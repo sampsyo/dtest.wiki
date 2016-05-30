@@ -1,7 +1,7 @@
 ## May 29 
 
 1. Pre-paper planning and tasks.  Goal: LSH case study and background and vision.
-  1. Explain that real application have a variety of interesting, statistical scoring possibilities
+  1. Explain that real applications have a variety of interesting, statistical scoring possibilities
   2. LSH Case study
     - synthetic data sets
     - justify score function (num_probes + bucket size?)
@@ -12,7 +12,7 @@
   4. Related work 
       - Nitro and follow-up, 
       - Hadi's paper, 
-      - fuzz testing)
+      - fuzz testing
   5. Distribution testing theory literature
     - equivalence testing.
     - ks_2samp test
