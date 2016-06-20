@@ -28,12 +28,13 @@
 2. Writing! Task list.
   - [ ] Brain dumping for LSH stuff.  Leave blanks for future science. [C]
   - [ ] Describe the dTest system, as it works currently. [A]
-    - overview
-    - examples (command line)
-    - intermediate files
-    - writing an extensible distribution or test
-    - future features
-  - [ ] Picture drafts [A]
+    - [x] overview
+    - [ ] usage stuff (in the appendix at the end)
+      - [ ] examples (command line)
+      - [ ] intermediate files
+      - [ ] writing an extensible distribution or test
+    - [ ] future features
+  - [x] Picture drafts [A]
     - Fix that damn picture (about the overall system), with section numbers.
   - [ ] Describe the ks_2samp and Clopson-Pearsonson, briefly. [AC]
   - [ ] Gather some references and add short blurbs about them. [AC]
@@ -45,7 +46,7 @@
   - [ ] Make a pass over the intro [C]
   - [ ] Propose evaluation methodology, hypothetically [AC]
     - generate a fake plot or two
-  - [ ] Collapse the applications into a single, coherent section. [AC]
+  - [x] Collapse the applications into a single, coherent section. [AC]
     - brain dump some more details about them
     - transcribe our email conversation about the ML application [C]
 
