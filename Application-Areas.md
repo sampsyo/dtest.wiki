@@ -1,4 +1,29 @@
- 
+###
+
+PLSH Paper
+http://istc-bigdata.org/plsh/docs/plsh_paper.pdf
+*Section 7.3* explains their parameter selection method
+
+FALCONN github
+https://github.com/falconn-lib/falconn/wiki
+and paper
+http://arxiv.org/abs/1509.02897
+
+CoveringLSH
+http://arxiv.org/abs/1507.03225 (theory)
+http://arxiv.org/abs/1602.02620 (empirical implementation)
+
+(Laarhoven paper with covering code thing http://arxiv.org/pdf/1511.07527.pdf)
+
+Multi-index hashing 
+"Fast exact search in Hamming space with multi-index hashing."
+https://www.cs.toronto.edu/~norouzi/research/papers/multi_index_hashing.pdf
+code: http://www.cs.toronto.edu/~norouzi/research/mih/
+
+Parameter-free range reporting
+Thomas D. Ahle, Martin Aumüller, and Rasmus Pagh
+http://arxiv.org/pdf/1605.02673.pdf
+
 ### Hash Tables
   - new and possibly useful theory paper http://arxiv.org/abs/1411.7191 on better hash function stuff and approximation algorithms and this one http://arxiv.org/abs/1411.4982
   - This blog post (and other posts on the blog) do some testing of real world hash functions and how well they work for different application areas (http://research.neustar.biz/2012/08/20/k-minimum-values-sketching-error-hash-functions-and-you/).
