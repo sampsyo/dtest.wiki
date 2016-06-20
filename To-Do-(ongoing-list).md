@@ -43,7 +43,7 @@
     - Hadi's paper
     - Hash testing paper
     - Review some current parameter choosing strategies for LSH
-  - [ ] Make a pass over the intro [C]
+  - [x] Make a pass over the intro [C]
   - [ ] Propose evaluation methodology, hypothetically [AC]
     - generate a fake plot or two
   - [x] Collapse the applications into a single, coherent section. [AC]
